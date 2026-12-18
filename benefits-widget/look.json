@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "which workplace benefits are still to claim, each benefit's claim deadline and days left, a tick when claimed",
+  "asked": "",
+  "theme": false,
+  "build": "subs",
+  "things": ["claim form", "receipt", "calendar date tile", "ticket stub", "rubber stamp", "envelope"],
+  "ideas": [
+    {"name": "Date tile rows", "body": "each row leads with a small calendar tile: month band over the day number, deep green ink on pale mint", "holds": "tile shows the deadline date, row shows benefit name and days left, tick at the end", "detail": "no amounts, no icons per benefit", "own": false, "ground": "#F3F7F4 #1F7A4D #D9EFE2 #0F1A14 dark #14201A", "type": "rounded", "rows": "date tile, name over 'in 12 days', empty ring tick", "fit": 5, "calm": false},
+    {"name": "Stamp count", "body": "big round claim stamp outline holding the count still to claim, rows below", "holds": "stamp holds count to claim, rows hold name and deadline", "detail": "no texture, flat ring", "own": false, "ground": "#FFF6F0 #C2410C #FBE3D3 #1A120D dark #221812", "type": "default", "rows": "name over date, ring tick", "fit": 4, "calm": false},
+    {"name": "Ticket stubs", "body": "each benefit a ticket stub with a notched edge, days left on the stub", "holds": "stub holds days left, ticket holds name", "detail": "no barcode", "own": false, "ground": "#EEF2FF #3949AB #DDE3FF #0E1230 dark #151A3A", "type": "rounded", "rows": "stub with days, name and date, tick", "fit": 3, "calm": false},
+    {"name": "Plain card", "body": "white card, ink and gray text, one blue accent on the days-left numbers and ticks", "holds": "hero count of claims due, rows of name and deadline", "detail": "no shapes", "own": false, "ground": "#FFFFFF #1C1C1E #8E8E93 #0A84FF dark #1C1C1E", "type": "default", "rows": "name over deadline, days right, tick", "fit": 4, "calm": true}
+  ]
+}
